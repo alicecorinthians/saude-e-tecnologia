@@ -1,0 +1,157 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body {
+font-family: Arial, sans-serif;
+background: linear-gradient(135deg, #071c35, #123e63, #087e8b);
+min-height: 100vh;
+display: flex;
+justify-content: center;
+align-items: center;
+padding: 20px;
+color: white;
+}
+
+.game-container {
+width: 100%;
+max-width: 650px;
+background: #ffffff;
+color: #172b43;
+padding: 30px;
+border-radius: 20px;
+box-shadow: 0 10px 35px #0005;
+}
+
+header {
+text-align: center;
+margin-bottom: 30px;
+}
+
+header h1 {
+color: #087e8b;
+margin-bottom: 10px;
+}
+
+header p {
+color: #64748b;
+}
+
+.info {
+display: flex;
+justify-content: space-between;
+margin-bottom: 12px;
+font-weight: bold;
+color: #087e8b;
+}
+
+.progress-bar {
+height: 10px;
+background: #dce7ed;
+border-radius: 20px;
+overflow: hidden;
+margin-bottom: 30px;
+}
+
+#progress-fill {
+height: 100%;
+width: 0%;
+background: #0eaaa5;
+transition: width 0.4s;
+}
+
+h2 {
+margin-bottom: 20px;
+line-height: 1.4;
+}
+
+#answers {
+display: flex;
+flex-direction: column;
+gap: 12px;
+}
+
+.answer {
+padding: 15px;
+background: #edf5f8;
+border: 2px solid #d6e5ec;
+border-radius: 10px;
+cursor: pointer;
+text-align: left;
+font-size: 15px;
+color: #172b43;
+transition: 0.2s;
+}
+
+.answer:hover:not(:disabled) {
+background: #d5f3f0;
+border-color: #087e8b;
+}
+
+.answer:disabled {
+cursor: default;
+opacity: 0.9;
+}
+
+.answer.correct {
+background: #d5f5df;
+border-color: #25a45a;
+}
+
+.answer.wrong {
+background: #ffe0e0;
+border-color: #df4444;
+}
+
+button {
+background: #087e8b;
+color: white;
+border: none;
+border-radius: 10px;
+padding: 14px 22px;
+font-size: 16px;
+font-weight: bold;
+cursor: pointer;
+margin-top: 20px;
+transition: 0.2s;
+}
+
+button:hover {
+background: #065b69;
+}
+
+#feedback {
+margin-top: 20px;
+font-weight: bold;
+line-height: 1.5;
+}
+
+#start-screen, #end-screen {
+text-align: center;
+}
+
+#start-screen p, #end-screen p {
+line-height: 1.6;
+margin-bottom: 12px;
+}
+
+[hidden] {
+display: none !important;
+}
+
+@media (max-width: 500px) {
+.game-container {
+padding: 20px;
+}
+
+header h1 {
+font-size: 23px;
+}
+
+.answer {
+font-size: 14px;
+}
+}
+

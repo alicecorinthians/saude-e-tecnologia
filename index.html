@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Missão Saúde Digital</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <main class="game-container">
+
+        <header>
+
+            <h1>🧬 Missão Saúde Digital</h1>
+
+            <p>Suas escolhas podem salvar sua missão!</p>
+
+        </header>
+
+        <section id="game">
+
+            <div class="info">
+
+                <span id="progress">Pergunta 1 de 10</span>
+
+                <span id="path">Caminho 1</span>
+
+            </div>
+
+            <div class="progress-bar">
+
+                <div id="progress-fill"></div>
+
+            </div>
+
+            <h2 id="question">Preparado para começar?</h2>
+
+            <div id="answers"></div>
+
+            <p id="feedback"></p>
+
+            <button id="next-btn" onclick="nextQuestion()" hidden>
+
+                Continuar →
+
+            </button>
+
+        </section>
+
+        <section id="start-screen">
+
+            <h2>Bem-vindo à missão!</h2>
+
+            <p>
+
+                Você deverá responder perguntas sobre saúde e tecnologia.
+
+                Tome decisões inteligentes para chegar ao final.
+
+            </p>
+
+            <p>⚠️ Cuidado! Existem quatro Game Overs escondidos.</p>
+
+            <button onclick="startGame()">INICIAR JOGO</button>
+
+        </section>
+
+        <section id="end-screen" hidden>
+
+            <h2 id="end-title"></h2>
+
+            <p id="end-message"></p>
+
+            <button onclick="restartGame()">Jogar novamente</button>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+
